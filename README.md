@@ -17,10 +17,11 @@ Open-source AI video creation with an infinite canvas and a natural-language wor
       <a href="https://metaso.cn/minimax-h3/?s=AICON"><img src="docs/media/metasota-logo.png" width="160" alt="秘塔科技 MetaSota"></a>
     </td>
     <td>
-      <strong>MiniMax H3 视频生成 API｜秘塔科技</strong><br>
-      秘塔科技提供高性价比的 MiniMax H3 视频生成服务。视频生成 <strong>1 分钱一秒</strong>，我们准备了 <strong>8000 张 GPU</strong> 支撑服务。<br>
+      <strong>视频生成 API｜秘塔科技</strong><br>
+      <strong>【MiniMax H3】</strong>视频生成 <strong>1 分钱一秒</strong>，我们准备了 <strong>8000 张 GPU</strong> 支撑服务：<br>
       <strong>768P 低至 0.01 元/秒，1080P 低至 0.016 元/秒。</strong><br>
       支持直出 30 秒视频，API 兼容 <strong>OpenAI 协议</strong>，同时支持 <strong>ComfyUI</strong>，比本地部署还便宜。<br>
+      <strong>【HappyWan】</strong>限时折扣：<strong>5.8 折！</strong><br><br>
       🎁 通过 <a href="https://metaso.cn/minimax-h3/?s=AICON">AICON 专属链接注册</a>，即可领取赠送额度及专属优惠。
     </td>
   </tr>
